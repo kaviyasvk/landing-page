@@ -1,0 +1,762 @@
+/* ---------- General ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #000000, #032b0f);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ---------- Webinar Section ---------- */
+.webinar-section {
+  background: radial-gradient(circle at 50% 40%, rgba(0, 255, 100, 0.2), #000 80%);
+  color: #fff;
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* ---------- Left Text ---------- */
+.text-section {
+    flex: 1;
+    min-width: 300px;
+}
+
+.text-section h1 {
+    font-size: 2.2rem;
+    line-height: 1.3;
+    color: #ffffff;
+}
+
+.text-section h1 span {
+    color: #00ff88;
+}
+
+.text-section p {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    color: #cfcfcf;
+    max-width: 500px;
+}
+
+/* ---------- Right Card ---------- */
+.card {
+    background: rgba(0, 50, 0, 0.8);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 255, 128, 0.3);
+    flex: 1;
+    min-width: 300px;
+}
+
+.card h2 {
+    color: #00ff88;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #c9c9c9;
+}
+
+.card ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.card ul li {
+    margin-bottom: 8px;
+    color: #d2d2d2;
+    position: relative;
+    padding-left: 18px;
+}
+
+.card ul li::before {
+    content: "›";
+    position: absolute;
+    left: 0;
+    color: #00ff88;
+}
+
+/* ---------- Button ---------- */
+button {
+    background: #00ff88;
+    border: none;
+    color: #000;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00cc66;
+}
+
+/* ---------- Program Section ---------- */
+.program-section {
+    text-align: center;
+    padding: 80px 10%;
+    background: radial-gradient(circle at center, #002b0a, #000000);
+}
+
+.program-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 50px;
+}
+
+/* Centered 2x2 Grid */
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 300px);
+    grid-template-rows: repeat(2, auto);
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.program-box {
+    background: rgba(11, 11, 11, 0.7);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #d9f5e8;
+    font-size: 1.05rem;
+    width: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.program-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.3);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+    }
+
+    .text-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .program-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- Grid Layout ---------- */
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 350px);
+    gap: 40px 50px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+/* ---------- Program Boxes ---------- */
+.program-box {
+    background: rgba(0, 0, 0, 0.8);
+    border: 1px solid rgba(0, 255, 136, 0.7);
+    border-radius: 10px;
+    padding: 25px 30px;
+    color: #fff;
+    font-size: 1.05rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: flex-start;
+    width: 350px;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.1);
+    transition: all 0.3s ease;
+}
+
+.program-box:hover {
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.4);
+    transform: scale(1.03);
+}
+
+/* ---------- Check Icon ---------- */
+.check {
+    background: #00ff88;
+    color: #000;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.6);
+}
+
+/* ---------- Single Centered Box ---------- */
+.single {
+    margin: 0 auto;
+    width: 350px;
+}
+
+
+body {
+  background: radial-gradient(circle at top, #001100, #000);
+  font-family: "Poppins", sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.learning-section {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.learning-section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 50px;
+  color: #fff;
+}
+
+.learning-box {
+  position: relative;
+  background: linear-gradient(180deg, rgba(0, 40, 0, 0.9), rgba(0, 0, 0, 0.9));
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 20px 10px;
+  margin: 0 auto 40px auto;
+  width: 90%;
+  max-width: 800px;
+  text-align: left;
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.1);
+}
+
+.day-tag {
+  position: absolute;
+  top: -15px;
+  left: 25px;
+  background: linear-gradient(90deg, #00ff80, #00994d);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 5px 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+.day2 {
+  background: linear-gradient(90deg, #00cc66, #006633);
+}
+
+.day3 {
+  background: linear-gradient(90deg, #080a08, #060706);
+}
+
+.learning-box h3 {
+  font-size: 1.3rem;
+  color: #00ff80;
+  margin-bottom: 15px;
+}
+
+.learning-box ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  line-height: 1.3;
+}
+
+.learning-box li {
+  color: #ddd;
+  margin-bottom: 8px;
+}
+
+/* General background and font (reuse existing styles if already added) */
+body {
+  background: radial-gradient(circle at top, #001100, #000);
+  font-family: "Poppins", sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Cohort Section ---------- */
+.cohort-section {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.cohort-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.cohort-boxes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.cohort-box {
+  position: relative;
+  width: 250px;
+  background: linear-gradient(180deg, rgba(0, 40, 0, 0.9), rgba(0, 0, 0, 0.9));
+  border: 1px solid rgba(175, 166, 166, 0.96);
+  border-radius: 10px;
+  padding: 25px 20px 20px 20px;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.1);
+  text-align: center;
+  min-height: 130px;
+}
+
+.cohort-tag {
+  background: linear-gradient(90deg, #00ff80, #00994d);
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.cohort-box p {
+  color: #ddd;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ---------- Program Directors Section ---------- */
+.directors-section {
+  text-align: center;
+  padding: 60px 20px 100px;
+}
+
+.directors-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.director-card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  background: linear-gradient(90deg, rgba(0, 60, 0, 0.9), rgba(0, 0, 0, 0.9));
+  border-radius: 10px;
+  border: 1px solid rgba(175, 166, 166, 0.96);
+  padding: 20px;
+  margin: 0 auto 30px auto;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.15);
+}
+
+.director-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.director-card p {
+  color: #eee;
+  text-align: left;
+  line-height: 1.8;
+  font-size: 1.00rem;
+}
+
+.director-card strong {
+  color: #00ff80;
+}
+
+/* =============== PROGRAM DETAILS SECTION =============== */
+
+.program-details {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px 80px; /* reduced top padding */
+  font-family: "Poppins", sans-serif;
+}
+
+.program-details h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #fff;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+.program-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* ---------- LEFT BOX ---------- */
+.join-box {
+  width: 400px;
+  border: 1.5px solid #00ff80;
+  border-radius: 12px;
+  padding: 35px 25px;
+  background: rgba(0, 255, 128, 0.05);
+  box-shadow: 0 0 20px rgba(0, 255, 128, 0.1);
+  text-align: left;
+}
+
+.join-box h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #f6fbf8;
+}
+
+.join-box p {
+  font-size: 0.95rem;
+  line-height: 1.6; 
+  color: #ffffffdd;
+  margin-bottom: 25px;
+}
+
+.register-btn {
+  width: 100%;
+  background: #40a271;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.register-btn:hover {
+  background: #00ff80;
+  color: #000;
+  transform: scale(1.03);
+}
+
+/* ---------- RIGHT COLUMN ---------- */
+.benefits {
+  width: 450px;
+  text-align: left;
+}
+
+.benefits h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+.benefits ul {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits li {
+  display: flex;
+  align-items: flex-start;
+  color: #ccc;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.benefits strong.highlight {
+  color: #fff; /* makes “Access to a powerful community” white */
+}
+
+.check {
+  background: linear-gradient(135deg, #00ff80, #00b85c);
+  color: #000;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-right: 10px;
+  padding: 3px 7px;
+  font-size: 0.9rem;
+}
+
+
+/* Section container */
+.webinar-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+}
+
+/* Grid layout */
+.webinar-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 50px;
+  width: 90%;
+  max-width: 1100px;
+}
+
+/* Left side text */
+.webinar-left h1 {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.webinar-left p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.6;
+}
+
+/* Right side card */
+.webinar-card {
+  background: linear-gradient(145deg, #002b1f, #004d3d);
+  border: 1.5px solid rgba(4, 231, 141, 0.924);
+  border-radius: 12px;
+  padding: 25px 25px 30px 25px;
+  box-shadow: 0 0 25px rgba(0,255,153,0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+.card-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #012c22;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Header inside card */
+.card-header h2 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-header p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+}
+
+/* Image inside card */
+.card-image img {
+  width: 120px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Card list */
+.card-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+.card-list li {
+  font-size: 14px;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 6px;
+  position: relative;
+  padding-left: 14px;
+}
+.card-list li::before {
+  content: "›";
+  color: #00ff88;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+/* Register button */
+.register-btn {
+  width: 100%;
+  background-color: #00b36a;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.register-btn:hover {
+  background-color: #00e08a;
+  box-shadow: 0 0 10px #00e08a;
+}
+
+/* ---------- RESPONSIVE FIX ---------- */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden !important;
+    }
+
+    .container,
+    .main,
+    .hero,
+    .content-wrapper {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100% !important;
+        text-align: center !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* LEFT TEXT BLOCK FIX */
+    .left,
+    .left-container,
+    .text-section {
+        width: 100% !important;
+        padding: 15px !important;
+        text-align: center !important;
+    }
+
+    .left h1,
+    h1 {
+        font-size: 26px !important;
+        line-height: 1.3 !important;
+    }
+
+    /* RIGHT CARD FIX */
+    .right,
+    .right-container,
+    .register-card {
+        width: 95% !important;
+        max-width: 380px !important;
+        margin: 0 auto !important;
+        padding: 20px !important;
+        display: block !important;
+    }
+
+    .register-btn,
+    button,
+    .cta {
+        width: 100% !important;
+        font-size: 18px !important;
+        padding: 14px !important;
+    }
+
+    /* IMAGE FIX INSIDE CARD */
+    .register-card img {
+        width: 100% !important;
+        height: auto !important;
+    }
+}
+
+/* =========================================
+   UNIVERSAL MOBILE RESPONSIVE FIX
+   Works for ALL mobile phones
+========================================= */
+@media (max-width: 992px) {
+  .webinar-content {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .webinar-section {
+    padding: 50px 20px;
+  }
+
+  .webinar-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center !important;
+  }
+
+  .webinar-left {
+    text-align: center !important;
+  }
+
+  .webinar-card {
+    max-width: 95%;
+    width: 100% !important;
+    margin: 0 auto;
+  }
+}
+
+/* Smaller Phones - Samsung A series, Pixel 4a, iPhone 8 */
+@media (max-width: 480px) {
+
+  .webinar-left h1 {
+    font-size: 26px !important;
+    line-height: 1.4;
+  }
+
+  .webinar-left p {
+    font-size: 14px;
+  }
+
+  .card-header h2 {
+    font-size: 18px;
+  }
+
+  .register-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+.phonetext {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  font-size: 50px;
+  visibility: collapse;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+@media only screen and (max-width: 414px){
+
+  .text {
+    visibility: collapse;
+  }
+
+  .phonetext{
+    visibility: visible;
+  }
+    
+  }
+
+
+
+/* <600px, 601px, 768px, 992px, 1200px */
+
+
+
+
